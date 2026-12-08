@@ -33,6 +33,10 @@ precisa de python 3.10 ou mais novo.
 
 outros arquivos `focos_mensal_br_*.csv` colocados em `dados/` são lidos junto, o que amplia o período disponível.
 
+## demonstração passo a passo
+
+`demonstracao.ipynb` percorre o mesmo caminho em blocos pequenos, mostrando os dados, a limpeza, os filtros, os indicadores, o texto, os gráficos e o PDF. está salvo com os resultados de São Félix do Xingu (PA), para ler sem executar.
+
 ## exemplos prontos
 
 | relatório | PDF |
