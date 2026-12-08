@@ -1,0 +1,6 @@
+# dados baixados do INPE (grandes demais para o GitHub)
+dados/
+
+# arquivos do Jupyter e do Python
+.ipynb_checkpoints/
+__pycache__/
