@@ -1,7 +1,8 @@
 # dados baixados do INPE (grandes demais para o github)
 dados/
 
-# PDFs gerados ao ensaiar a demonstração
+# PDFs gerados pelo programa
+relatorios/
 relatorios_demo/
 
 # arquivos do jupyter e do python
