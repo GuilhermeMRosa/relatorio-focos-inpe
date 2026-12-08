@@ -72,6 +72,3 @@ outros arquivos `focos_mensal_br_*.csv` colocados em `dados/` são lidos junto, 
 * comparar com o mesmo mês de outros anos.
 * considerar o vento para investigar de onde vem a fumaça.
 
-## uso de IA
-
-o código foi escrito com apoio de IA (Claude). as decisões de escopo e de funcionamento foram discutidas e definidas por mim.
